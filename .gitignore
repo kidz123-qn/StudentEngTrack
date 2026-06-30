@@ -1,0 +1,9 @@
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.vscode/
+
+# Local data backups exported from the app
+english-tracker-backup-*.json
